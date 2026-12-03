@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Галерея домашніх тортів, тістечок, пирогів, рулетів і сирників.">
+    <title>Тортики &amp; Тістечка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input class="filter-state" type="radio" name="category" id="filter-all" checked>
+    <input class="filter-state" type="radio" name="category" id="filter-pie">
+    <input class="filter-state" type="radio" name="category" id="filter-roll">
+    <input class="filter-state" type="radio" name="category" id="filter-cheesecake">
+    <input class="filter-state" type="radio" name="category" id="filter-pastry">
+    <input class="filter-state" type="radio" name="category" id="filter-cake">
+
+    <div class="site-shell">
+        <header class="site-header">
+            <h1>Тортики <span class="ampersand">&amp;</span> Тістечка</h1>
+        </header>
+
+        <nav class="top-filters" aria-label="Фільтр за видом виробу">
+            <label for="filter-pie">Пиріг</label>
+            <label for="filter-roll">Рулет</label>
+            <label for="filter-cheesecake">Сирники</label>
+            <label for="filter-pastry">Тістечко</label>
+            <label for="filter-cake">Торт</label>
+            <label for="filter-all">Скинути фільтр</label>
+        </nav>
+
+        <main class="content-layout">
+            <section class="product-grid" aria-label="Галерея десертів">
+                <article class="product-card" data-type="cake">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_8Q9R0BWMf1G0hG0hObji1CPOkIVXwdCJ_XSHtqOpYw&s=10" alt="Шматочок сметанкового торта">
+                        <div class="product-info">
+                            <p class="category">Торт:</p>
+                            <h2>Сметанковий</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>265</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="pastry">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHsn2qeeYpEv869kBctotLzLUgzWkMKZLIMbtMoRltbw&s=10" alt="Мафін із рожевим кремом">
+                        <div class="product-info">
+                            <p class="category">Тістечко:</p>
+                            <h2>Мафін</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>305</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="cheesecake">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJxls-hYtqoqOFydUzvDOUuyryH_1K6c59mwOmi6Mfrg&s=10" alt="Сирники з трьома видами ягід">
+                        <div class="product-info">
+                            <p class="category">Сирники:</p>
+                            <h2>Три ягоди</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>450</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="cake">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv38vtbhFe7XyY60R0gU3Vt8DHMn9vTugzqdO6gLks9g&s=10" alt="Шматочок смачного торта з горіхами">
+                        <div class="product-info">
+                            <p class="category">Торт:</p>
+                            <h2>Смачний</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>523</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="roll">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTUegbgJd_REHcCi4RniwarJ6ljwj81HPvvgO_Aw71uQ&s=10" alt="Шоколадний святковий рулет із горіхами">
+                        <div class="product-info">
+                            <p class="category">Рулет:</p>
+                            <h2>Святковий</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>380</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="pie">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT49uuVbei4W1Jelhdv83IsP37byuw5GyuVn6BGX0FzPQ&s=10" alt="Пиріг із вишневою начинкою та плетеним тістом">
+                        <div class="product-info">
+                            <p class="category">Пиріг:</p>
+                            <h2>Свято у бабусі</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>298</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="cake">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUbnJCoHwamMPkIVBwX1AhT2kJYUPYOhTtp72t2fT-Pw&s=10" alt="Шоколадний торт Ведмедик">
+                        <div class="product-info">
+                            <p class="category">Торт:</p>
+                            <h2>Ведмедик</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>600</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="pastry">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS5ccrBraCUhXeb5OngWJWbrF_4Nx0A-oKHVQ2XIkS4Q&s=10" alt="Рожевий десерт Живі квіти">
+                        <div class="product-info">
+                            <p class="category">Тістечко:</p>
+                            <h2>Живі квіти</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>438</strong> кКал</p>
+                </article>
+
+                <article class="product-card" data-type="pastry">
+                    <div class="product-top">
+                        <img class="dessert-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhT24QIZNTNv85xcWEpu2hKkm4VYk7pDeWWCfHKPO1Q&s=10" alt="Тістечко з маком та лимонною начинкою">
+                        <div class="product-info">
+                            <p class="category">Тістечко:</p>
+                            <h2>Лимонне з маком</h2>
+                        </div>
+                    </div>
+                    <p class="calories">Калорій у порції <strong>348</strong> кКал</p>
+                </article>
+            </section>
+
+            <aside class="desktop-filter">
+                <h2>Калорії у порції</h2>
+                <div class="range-mock" aria-hidden="true">
+                    <span class="range-line"></span>
+                    <span class="range-thumb thumb-left"></span>
+                    <span class="range-thumb thumb-right"></span>
+                </div>
+                <p class="range-caption">Від 0 до 400 кКал</p>
+
+                <nav class="side-categories" aria-label="Фільтр за видом виробу">
+                    <label for="filter-pie">Пиріг</label>
+                    <label for="filter-roll">Рулет</label>
+                    <label for="filter-cheesecake">Сирники</label>
+                    <label for="filter-pastry">Тістечко</label>
+                    <label for="filter-cake">Торт</label>
+                    <label for="filter-all">Скинути фільтр</label>
+                </nav>
+            </aside>
+        </main>
+
+        <footer class="site-footer">
+            <div >
+                <p>Контакти:</p>
+                <p>olegtortik@smakota.ua</p>
+</div>
+            <p> 2026 Smakota</p>
+        </footer>
+    </div>
+</body>
+</html>
